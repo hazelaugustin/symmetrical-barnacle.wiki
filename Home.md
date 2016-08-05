@@ -1,0 +1,2 @@
+Welcome to the symmetrical-barnacle wiki!
+![hazel](https://www.google.co.in/search?q=hazelgrace&tbm=isch&imgil=U_t-le2QbgSv-M%253A%253B8QzcULmaXgLLxM%253Bhttp%25253A%25252F%25252Fquotesgram.com%25252Fhazel-grace-lancaster-quotes%25252F&source=iu&pf=m&fir=U_t-le2QbgSv-M%253A%252C8QzcULmaXgLLxM%252C_&usg=__jlB3ZCXsryXlvB53opMSooQAsIw%3D&biw=1366&bih=671)
